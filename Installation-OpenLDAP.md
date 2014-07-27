@@ -1,20 +1,62 @@
-> pacman -S openldap
-resolving dependencies...
-looking for inter-conflicts...
-
-Packages (1): openldap-2.4.39-1
-
-Total Download Size:    0.97 MiB
-Total Installed Size:   3.10 MiB
-
-:: Proceed with installation? [Y/n] Y
-:: Retrieving packages ...
- openldap-2.4.39-1-armv6h                                                                                              990.2 KiB   693K/s 00:01 [########################################################################################] 100%
-(1/1) checking keys in keyring                                                                                                                  [########################################################################################] 100%
-(1/1) checking package integrity                                                                                                                [########################################################################################] 100%
-(1/1) loading package files                                                                                                                     [########################################################################################] 100%
-(1/1) checking for file conflicts                                                                                                               [########################################################################################] 100%
-(1/1) checking available disk space                                                                                                             [########################################################################################] 100%
-(1/1) installing openldap                                                                                                                       [########################################################################################] 100%
-synchronizing filesystem...
-> 
+> $ pacman -S openldap  
+> $ rm -f /etc/openldap/slapd.conf  
+> $ mkdir '/var/lib/openldap/dc=ssh,dc=hq'  
+> $ mv /var/lib/openldap/openldap-data/DB_CONFIG.example /var/lib/openldap/dc\=ssh\,dc\=hq/DB_CONFIG  
+> $ rm -rf /var/lib/openldap/openldap-data/  
+> $ cat /etc/openldap/slapd.ldif  
+>  
+> \#############  
+> \# cn=config #  
+> \#############  
+> dn: cn=config  
+> objectClass: olcGlobal  
+> cn: config  
+> olcArgsFile: /run/openldap/slapd.args  
+> olcPidFile: /run/openldap/slapd.pid  
+> olcLogLevel: stats  
+>  
+> \#############  
+> \# cn=module #  
+> \#############  
+>  
+> \#############  
+> \# cn=schema #  
+> \#############  
+> dn: cn=schema,cn=config  
+> objectClass: olcSchemaConfig  
+> cn: schema  
+>  
+> include: file:///etc/openldap/schema/core.ldif  
+>  
+> \################  
+> \# olcBackend=x #  
+> \################  
+>  
+> \#################  
+> \# olcDatabase=x #  
+> \#################  
+>  
+> \# olcDatabase=frontend  
+> dn: olcDatabase=frontend,cn=config  
+> objectClass: olcDatabaseConfig  
+> olcDatabase: frontend  
+>  
+> \# olcDatabase=config  
+> dn: olcDatabase=config,cn=config  
+> objectClass: olcDatabaseConfig  
+> olcDatabase: config  
+> olcRootDN: cn=directory_manager,cn=config  
+> olcRootPW: {SSHA}qmkWtIXexBkldOPs1JlAqD64u/3Wl4S4  
+>  
+> \# olcDatabase=hdb  
+> dn: olcDatabase=hdb,cn=config  
+> objectClass: olcDatabaseConfig  
+> objectClass: olcHdbConfig  
+> olcDatabase: hdb  
+> olcSuffix: dc=ssh,dc=hq  
+> olcRootDN: cn=directory_manager,dc=ssh,dc=hq  
+> olcRootPW: {SSHA}qmkWtIXexBkldOPs1JlAqD64u/3Wl4S4  
+> olcDbDirectory: /var/lib/openldap/dc=ssh,dc=hq  
+> olcDbIndex: default eq  
+> olcDbIndex: uid  
+> olcDbIndex: objectclass pres,eq  
