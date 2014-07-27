@@ -1,4 +1,10 @@
-### start / stop scripts (root aliases)
+# configuration files
+## openldap
+lorem ipsum  
+## openssh
+lorem ipsum
+
+# start / stop scripts (root aliases)
 
 start_openldap  
 stop_openldap  
