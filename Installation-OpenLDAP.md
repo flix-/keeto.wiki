@@ -60,3 +60,16 @@
 > olcDbIndex: default eq  
 > olcDbIndex: uid  
 > olcDbIndex: objectclass pres,eq  
+>  
+> $ slapadd -l /etc/openldap/slapd.ldif -F /etc/openldap/slapd.d/ -n0  
+> $ cat /usr/lib/systemd/system/slapd.service  
+>  
+> [Unit]  
+> Description=OpenLDAP server daemon  
+>  
+> [Service]  
+> Type=forking  
+> ExecStart=/usr/bin/slapd  
+>  
+> [Install]  
+> WantedBy=multi-user.target  
