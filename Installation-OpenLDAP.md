@@ -3,6 +3,7 @@
 > $ mkdir '/var/lib/openldap/dc=ssh,dc=hq'  
 > $ mv /var/lib/openldap/openldap-data/DB_CONFIG.example /var/lib/openldap/dc\=ssh\,dc\=hq/DB_CONFIG  
 > $ rm -rf /var/lib/openldap/openldap-data/  
+> $ mkdir /run/openldap  
 > $ cat /etc/openldap/slapd.ldif  
 >  
 > \#############  
