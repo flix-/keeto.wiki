@@ -1,7 +1,7 @@
 # services
-openldap port 389
-openssh (prod) port 22
-openssh (testing) port 5580
+openldap port 389  
+openssh (prod) port 22  
+openssh (testing) port 5580  
 
 # configuration files
 ## openldap
