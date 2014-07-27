@@ -15,3 +15,4 @@ stop_openldap
 start_sshd  
 stop_sshd  
 log_openssh  
+log_pam_openssh_x509
