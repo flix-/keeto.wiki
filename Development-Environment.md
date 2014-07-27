@@ -11,11 +11,12 @@ lorem ipsum
 ## pam modules
 /lib/security/
 
-# start / stop aliases (as root)
-start_openldap  
-stop_openldap  
-start_sshd  
-stop_sshd  
-restart_sshd
-log_openssh  
-log_pam_openssh_x509
+# aliases (as root)
+start-sshd  
+stop-sshd  
+restart-sshd  
+less-pam  
+less-sshd  
+tail-pam  
+tail-sshd  
+
