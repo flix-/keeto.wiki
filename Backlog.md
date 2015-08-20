@@ -2,3 +2,5 @@
 * Support more encryption ciphers
 * Support options for authorized_keys
 * CRL checking
+* Debian package
+* RPM
