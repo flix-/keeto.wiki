@@ -1,4 +1,4 @@
-**Features v0.2**
+**v0.2.0**
 * Map a local user to a different user in LDAP
 * Module for accessing authorized_keys file (lock...)
 
