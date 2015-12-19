@@ -3,6 +3,7 @@
 * Module for accessing authorized_keys file (lock...)
 
 **Backlog**
+* Outsource policy to policy file
 * Check key usage extension
 * Support more encryption ciphers
 * Support options for authorized_keys
