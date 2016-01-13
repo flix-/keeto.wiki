@@ -7,5 +7,6 @@
 * Check key usage extension
 * Support more encryption ciphers
 * Support options for authorized_keys
+* Support exclusion of specific accounts
 * CRL checking
 * RPM package
