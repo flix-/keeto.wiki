@@ -10,5 +10,4 @@
 * Support exclusion of specific accounts
 * CRL checking
 * RPM package
-
 * Register OID's
