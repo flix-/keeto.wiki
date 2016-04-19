@@ -11,3 +11,4 @@
 * CRL checking
 * RPM package
 * Register OID's
+* Additional features per Profile (Restrict to time, Restrict to number of usages)
