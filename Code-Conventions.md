@@ -1,4 +1,8 @@
-# Error handling
-## Functions producing no error
+# Return / Error handling
+## Return conventions
+### Functions producing no error
 lorem ipsum
-## Functions producing
+### Functions producing
+lorem ipsum
+## Error handling
+lorem ipsum
