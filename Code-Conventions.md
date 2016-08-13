@@ -1,5 +1,5 @@
 # Return / Error handling
-* int result for the result of the function
+* int result for the result of the function (most of the times not needed as return xyz can be used)
 * int rc for catching the result of a function
 * no enforcement of single return
 
