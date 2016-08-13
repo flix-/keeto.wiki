@@ -1,8 +1,12 @@
 # Return / Error handling
+* int result for the result of the function
+* int rc for catching the result of a function
+* no enforcement of single return
+
 ## Return conventions
 ### Functions producing no error
 lorem ipsum
-### Functions producing
+### Functions producing errors
 lorem ipsum
 ## Error handling
 lorem ipsum
