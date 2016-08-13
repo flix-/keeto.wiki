@@ -6,3 +6,6 @@ lorem ipsum
 lorem ipsum
 ## Error handling
 lorem ipsum
+
+# Logging
+lorem ipsum
