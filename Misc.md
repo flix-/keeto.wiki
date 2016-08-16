@@ -5,3 +5,4 @@
 4. selet frame with frame #
 5. set breakpoint
 6. set sleepy = 0
+7. continue
