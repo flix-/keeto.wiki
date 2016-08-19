@@ -13,3 +13,6 @@ lorem ipsum
 
 # Logging
 lorem ipsum
+
+# malloc / free responsibility
+* the function that provides the buffer is responsible to free it
