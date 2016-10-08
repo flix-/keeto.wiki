@@ -6,6 +6,3 @@
 5. set breakpoint
 6. set sleepy = 0
 7. continue
-
-# Questions
-1. A function that malloc a buffer for the caller. If the function fails and returns an error code. Shall the buffer be freed by the caller or the callee?
