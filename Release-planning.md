@@ -1,12 +1,6 @@
-**v0.2.0**
-* Map a local user to a different user in LDAP
-* Support options for authorized_keys
-* Check CRL
-* Check Key Usage
+**v0.3.0**
+* Allow profiles to have n key providers / target keystores
+* Support OpenSSL 1.1.*
+* Support option to specify whether STARTTLS shall be enforced or not
 
-**Backlog**
-* Support more encryption ciphers
-* Support exclusion of specific accounts
-* RPM package
-* Register OID's
-* Additional features per Profile (Restrict to time, Restrict to number of usages)
+
