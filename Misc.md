@@ -1,5 +1,5 @@
 # Debug running process
-1. Put POX509_DEBUG where program shall start sleeping
+1. Put 'KEETO_DEBUG;' where program shall start sleeping
 2. gdb -p <process_id>
 3. show frames with bt
 4. selet frame with frame #
