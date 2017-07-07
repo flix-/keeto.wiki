@@ -5,7 +5,7 @@
 a) md5 support only until OpenSSH 6.8  
 b) hex format until OpenSSH 6.8  
 c) base64 format and md5/sha256 from OpenSSH 6.8 on  
-* export effective user id to environment in open_session() (OpenSSH 7.6)
+* export real user id to environment in open_session() (OpenSSH 7.6)
 * log <fingerprint, uid> mappings so audit of OpenSSH logs becomes possible
 * change ldap schema to enable generation of PuTTY profiles from ldap
 
