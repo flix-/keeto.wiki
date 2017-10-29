@@ -7,7 +7,7 @@ b) base64 format for sha256 from OpenSSH 6.8 on, md5 still hex format
 * export real user id to environment in open_session() (OpenSSH 7.6)
 * log <fingerprint, uid> mappings so audit of OpenSSH logs becomes possible
 * change ldap schema to enable generation of PuTTY profiles from ldap
-* docker images
+* create docker environment with autdit logging within database
 
 **Backlog**
 * usage of pam conversation function e.g. to query user for connection reason or enable 2fa / ticket checking
