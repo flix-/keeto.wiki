@@ -10,6 +10,6 @@ b) base64 format for sha256 from OpenSSH 6.8 on, md5 still hex format
 * create docker environment with autdit logging within database
 
 **Backlog**
+* ECDSA support (https://tools.ietf.org/html/rfc5480, https://tools.ietf.org/html/rfc5656, https://www.openssh.com/txt/release-5.7)
 * usage of pam conversation function e.g. to query user for connection reason or enable 2fa / ticket checking
 * enable monitoring of commands
-* ECDSA support (https://tools.ietf.org/html/rfc5480, https://tools.ietf.org/html/rfc5656, https://www.openssh.com/txt/release-5.7)
