@@ -4,3 +4,4 @@
 * enable monitoring of commands
 * enhance ldap schema to enable generation of PuTTY profiles from ldap
 * ldap referral handling
+* retrieve access profiles via http(s)
